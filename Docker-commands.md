@@ -1,0 +1,21 @@
+ ### Start the application from root folder:
+ ```sh
+ docker-compose up -d
+ ```
+### Docker container shell access
+```sh
+docker exec -it container_name bash
+```
+### Start already created docker images
+```sh
+sudo docker-compose start
+```
+### Stop already created docker images
+```sh
+docker-compose stop
+```
+### Stop and clear services
+this will delete stop and delete docker images
+```sh
+docker-compose down -v
+```
