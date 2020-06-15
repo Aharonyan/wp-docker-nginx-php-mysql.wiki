@@ -1,14 +1,20 @@
 Some times we need to do more and complexes thinks with cron and if we do not change the cron running to the server-side it will slow up the site performance.
 Cron installed in the www-php_wp-cli container, what wee need to do
-1. Enter to that container 
+
+**Enter to the container** 
 ```sh
 docker exec -it www-php_wp-cli bash
 ```
-2. We need to open crontab file 
+**We need to open the crontab file** 
 ```sh
 crontab -e
 ```
-3. And here we can add for example the code that will run wp cron every 1 minute 
+**And here we can add for example the code that will run wp cron every 1 minute** 
 ```sh
 * * * * *  cd /var/www/html/public/your_wp_directory; /bin/wp cron event run --due-now >/dev/null 2>&1 --allow-root
+```
+
+**If you using [action scheduler](https://actionscheduler.org/) and it is stuck**
+```sh
+wp action-scheduler run --allow-root
 ```
