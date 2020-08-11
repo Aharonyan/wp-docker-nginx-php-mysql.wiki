@@ -72,7 +72,7 @@ then log in with the new user credentials `ssh user_name@ip_adress`
 
 `sudo chown -R www-data:www-data www/web/public`
 
-**Create a folder with a domain name in `www/web/public` **
+**Create a folder with a domain name in `www/web/public`**
 
 **Add DB in PHPMyAdmin in `youre_server_ip:8080`**
 
