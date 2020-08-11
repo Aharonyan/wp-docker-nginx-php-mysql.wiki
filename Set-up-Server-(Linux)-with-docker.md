@@ -56,8 +56,9 @@ then log in with the new user credentials `ssh user_name@ip_adress`
 
 `sudo usermod -aG docker user_name`
 
-**[Install docker compose](https://docs.docker.com/compose/install/)**
-https://docs.docker.com/compose/install/
+**Install docker compose**
+
+`https://docs.docker.com/compose/install/`
 
 **Cloning docker repo**
 
