@@ -9,7 +9,7 @@ docker exec -it www-php_wp-cli bash
 ```sh
 crontab -e
 ```
-**!Important the path of corn can be different that is why copy path from env for this docker setup this here it is, add to crontab too**
+**!Important copy this code to crontab file before all other commands**
 
 `PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin`
 
