@@ -9,6 +9,10 @@ docker exec -it www-php_wp-cli bash
 ```sh
 crontab -e
 ```
+**!Important the path of corn can be different that is why copy path from env for this docker setup this here it is, add to crontab too**
+
+`PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin`
+
 **And here we can add for example the code that will run wp cron every 1 minute** 
 ```sh
 * * * * *  cd /var/www/html/public/your_wp_directory; /bin/wp cron event run --due-now >/dev/null 2>&1 --allow-root
