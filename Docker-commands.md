@@ -23,3 +23,7 @@ docker-compose down -v
 ```sh
 docker-compose up -d --force-recreate --build
 ```
+** Backup database **
+```sh
+docker exec www-mysql /usr/bin/mysqldump -u root --password=root DATABASE > backup.sql
+```
