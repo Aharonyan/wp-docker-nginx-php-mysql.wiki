@@ -64,6 +64,8 @@ then log in with the new user credentials `ssh user_name@ip_adress`
 
 `git clone https://github.com/Aharonyan/wp-docker-nginx-php-mysql www`
 
+**Open www/.env file and change MySQL root password**
+
 **Go to folder www**
 
 `docker-compose up -d`
